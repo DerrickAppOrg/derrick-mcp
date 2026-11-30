@@ -1,5 +1,7 @@
 # Derrick MCP Server
 
+[![DerrickAppOrg/derrick-mcp MCP server](https://glama.ai/mcp/servers/DerrickAppOrg/derrick-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DerrickAppOrg/derrick-mcp)
+
 B2B data enrichment tools for any MCP-compatible AI client: find emails, enrich LinkedIn profiles, search companies, and more.
 
 Tools are **dynamically loaded** from the Derrick API at startup, so new actions are available automatically.
