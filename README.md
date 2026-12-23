@@ -1,4 +1,6 @@
 # Derrick MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-derrickapporg-derrick-mcp-40be81dc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-derrickapporg-derrick-mcp-40be81dc)
+
 
 B2B data enrichment tools for any MCP-compatible AI client — find emails, enrich LinkedIn profiles, search companies, and more.
 
